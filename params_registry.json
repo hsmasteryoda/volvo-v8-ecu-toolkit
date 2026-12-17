@@ -1,0 +1,20 @@
+{
+  "_comment": "Named editable ECU parameters for the B8444S (1E10_RC US_BAS cal, HW 6G91-14C275-CA30). Each entry: addr (flash offset), dtype (f32|u8|u16), scale, offset, unit, value = decoded*scale+offset. Edit in the GUI Parameters tab; Save As re-runs the Denso checksum. CONFIDENCE: 'verified' = decoded+validated; 'strong' = structurally clear but not traced to the output; 'candidate' = plausible, verify on bench. Tables (rev limit, idle, warmup, lambda, cam, dwell) are edited in the Tune editor tab -- addresses listed under _tables for reference.",
+  "scalars": [
+    {"name": "Cooling fan — kick ON temp",  "addr": "0xDE12C", "dtype": "f32", "scale": 1.0, "offset": 0.0, "unit": "°C", "min": 80, "max": 120, "confidence": "strong", "desc": "Coolant temp at which the cooling fan turns on. Pairs with kick-OFF (hysteresis ~2.2°C). Strong candidate: a clean on/off temp pair; verify against fan behavior on the bench before trusting."},
+    {"name": "Cooling fan — kick OFF temp", "addr": "0xDE140", "dtype": "f32", "scale": 1.0, "offset": 0.0, "unit": "°C", "min": 78, "max": 118, "confidence": "strong", "desc": "Coolant temp at which the cooling fan turns off. Must stay below kick-ON by the hysteresis gap or the fan will chatter."}
+  ],
+  "_tables": [
+    {"name": "Rev limit vs ECT",        "node": "0x5C7D8", "note": "8pt ECT→rpm; normal 6500, drops to 3500 >150°C (overtemp). Edit cells in Tune editor to change the 6500 rev limit."},
+    {"name": "Idle target vs ECT",      "node": "0x581BE", "note": "1050 cold → 650 warm rpm. Raise warm cells for a lumpy-cam idle."},
+    {"name": "Warmup enrichment vs ECT","node": "0x4FFC6", "note": "1.27 cold → 1.0 warm fuel ×. Nudge near 20°C if a bench start is lean/rich."},
+    {"name": "Cranking fuel vs ECT",    "node": "0x4D87C", "note": "extra crank pulse <10°C only."},
+    {"name": "Spark dwell (rpm×V)",      "node": "0x5C714", "note": "6.5ms@6V → 2ms@16V."},
+    {"name": "Fuel VE map",             "node": "0x4FB1E", "note": "16×16 main fuel; target of fuel_autotune.py."},
+    {"name": "AFR target (rpm×load)",    "node": "0x4D54A", "note": "14.6 cruise / 10.7 WOT. Use the 'Lean cruise (MPG)' button to lean only the cruise cells safely."},
+    {"name": "Base spark (rpm×load)",   "node": "0x55FBE", "note": "base ignition advance; up to 40° BTDC. Add timing where you have octane margin for power."},
+    {"name": "Knock retard authority b1","node": "0x5E0B4", "note": "15×15; up to 16° pull in the torque zone. Reduce on premium fuel to recover timing (HP lever, report 81)."},
+    {"name": "Knock retard authority b2","node": "0x5E4B0", "note": "bank-2 copy of 0x5E0B4; keep the two matched."},
+    {"name": "Cam targets (4 phasers)", "node": "0x4DBBC/0x4DC7C/0x4DD3C/0x4DDFC", "note": "the crown-jewel VVT maps — biggest unique-to-this-engine HP lever."}
+  ]
+}

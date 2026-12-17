@@ -1,0 +1,92 @@
+name: build-installers
+
+# Builds standalone one-file installers for Windows, Linux and macOS with PyInstaller.
+# - Runs on every push/PR (artifacts you can download from the run) and on manual dispatch.
+# - On a version tag (v*), it also publishes a GitHub Release with all three binaries attached.
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+# Pushing a branch and a tag for the SAME commit (as a release does) spawns two
+# runs that compete for the single free macOS runner, starving one of them. Group
+# by commit so the later run (the tag) cancels the redundant main-push run.
+concurrency:
+  group: build-${{ github.sha }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write   # needed to create the Release on a tag
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            artifact: VolvoV8-ECU-Toolkit-linux
+            asset: VolvoV8-ECU-Toolkit
+          - os: windows-latest
+            artifact: VolvoV8-ECU-Toolkit-windows
+            asset: VolvoV8-ECU-Toolkit.exe
+          - os: macos-latest
+            artifact: VolvoV8-ECU-Toolkit-macos
+            asset: VolvoV8-ECU-Toolkit.app
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install tkinter (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y python3-tk
+
+      - name: Install PyInstaller
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Build (one-file)
+        run: pyinstaller --noconfirm VolvoV8-ECU-Toolkit.spec
+
+      - name: Package (Linux) — rename to a unique asset name
+        if: runner.os == 'Linux'
+        run: mv dist/VolvoV8-ECU-Toolkit dist/VolvoV8-ECU-Toolkit-linux-x86_64
+
+      - name: Package (macOS) — zip the .app bundle
+        if: runner.os == 'macOS'
+        run: |
+          cd dist
+          zip -r -y VolvoV8-ECU-Toolkit-macos.zip VolvoV8-ECU-Toolkit.app
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: |
+            dist/VolvoV8-ECU-Toolkit-linux-x86_64
+            dist/VolvoV8-ECU-Toolkit.exe
+            dist/VolvoV8-ECU-Toolkit-macos.zip
+          if-no-files-found: ignore
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/**/*
+          generate_release_notes: true

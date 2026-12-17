@@ -1,0 +1,4091 @@
+[
+ {
+  "pin": "A6",
+  "color": "GRN/BRN",
+  "name": "Crank / impulse sensor (+)",
+  "sub": "Timing",
+  "conf": "HIGH",
+  "loc": "top rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A6"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Impulse (crank) sensor",
+    "loc": "top rear of engine",
+    "term": "T2"
+   }
+  ],
+  "ess": true,
+  "essreason": "CRANK signal \u2014 mandatory, NO-START without it"
+ },
+ {
+  "pin": "A30",
+  "color": "YEL/VIO",
+  "name": "Crank / impulse sensor (signal)",
+  "sub": "Timing",
+  "conf": "HIGH",
+  "loc": "top rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A30"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Impulse (crank) sensor",
+    "loc": "top rear of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": true,
+  "essreason": "CRANK signal \u2014 mandatory, NO-START without it"
+ },
+ {
+  "pin": "A31",
+  "color": "YEL/BLU",
+  "name": "Camshaft position sensor (exhaust cam, bank 1)",
+  "sub": "Timing",
+  "conf": "STRONG",
+  "loc": "top left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A31"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/BLU"
+   },
+   {
+    "t": "component",
+    "v": "Cam position sensor (exhaust cam, bank 1)",
+    "loc": "top left side of engine",
+    "term": "T3 signal"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam position \u2014 avoids VVT limp, needed for correct running"
+ },
+ {
+  "pin": "A32",
+  "color": "WHT/GRN",
+  "name": "Camshaft position sensor (exhaust cam, bank 2)",
+  "sub": "Timing",
+  "conf": "STRONG",
+  "loc": "top right rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A32"
+   },
+   {
+    "t": "wire",
+    "v": "WHT/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Cam position sensor (exhaust cam, bank 2)",
+    "loc": "top right rear of engine",
+    "term": "T3 signal"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam position \u2014 avoids VVT limp, needed for correct running"
+ },
+ {
+  "pin": "A33",
+  "color": "GRN/VIO",
+  "name": "Camshaft position sensor (intake cam, bank 1)",
+  "sub": "Timing",
+  "conf": "STRONG",
+  "loc": "top left rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A33"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Cam position sensor (intake cam, bank 1)",
+    "loc": "top left rear of engine",
+    "term": "T3 signal"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam position \u2014 avoids VVT limp, needed for correct running"
+ },
+ {
+  "pin": "A34",
+  "color": "YEL/RED",
+  "name": "Camshaft position sensor (intake cam, bank 2)",
+  "sub": "Timing",
+  "conf": "STRONG",
+  "loc": "top right rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A34"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/RED"
+   },
+   {
+    "t": "component",
+    "v": "Cam position sensor (intake cam, bank 2)",
+    "loc": "top right rear of engine",
+    "term": "T3 signal"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam position \u2014 avoids VVT limp, needed for correct running"
+ },
+ {
+  "pin": "cam-5V",
+  "color": "GRN/BRN",
+  "name": "Cam sensor 5V supply (shared)",
+  "sub": "Timing",
+  "conf": "CONFIRM",
+  "loc": "engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "sensor 5V"
+   },
+   {
+    "t": "splice",
+    "v": "cam supply splice"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BRN"
+   },
+   {
+    "t": "component",
+    "v": "all 4 cam sensors",
+    "loc": "engine",
+    "term": "T1"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam sensor supply / ground"
+ },
+ {
+  "pin": "cam-GND",
+  "color": "VIO",
+  "name": "Cam sensor ground (shared)",
+  "sub": "Timing",
+  "conf": "CONFIRM",
+  "loc": "engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "sensor gnd"
+   },
+   {
+    "t": "splice",
+    "v": "cam ground splice"
+   },
+   {
+    "t": "wire",
+    "v": "VIO"
+   },
+   {
+    "t": "component",
+    "v": "all 4 cam sensors",
+    "loc": "engine",
+    "term": "T2"
+   }
+  ],
+  "ess": true,
+  "essreason": "cam sensor supply / ground"
+ },
+ {
+  "pin": "A66",
+  "color": "BLU/GRY",
+  "name": "MAF sensor signal",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "on air intake",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A66"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/GRY"
+   },
+   {
+    "t": "component",
+    "v": "Mass airflow (MAF) sensor",
+    "loc": "on air intake",
+    "term": "T4"
+   }
+  ],
+  "ess": true,
+  "essreason": "MAF (mass airflow) \u2014 primary load signal"
+ },
+ {
+  "pin": "A70",
+  "color": "YEL/VIO",
+  "name": "MAF 5V / reference",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "on air intake",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A70"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Mass airflow (MAF) sensor",
+    "loc": "on air intake",
+    "term": "T3"
+   }
+  ],
+  "ess": true,
+  "essreason": "MAF (mass airflow) \u2014 primary load signal"
+ },
+ {
+  "pin": "A15",
+  "color": "WHT/BRN",
+  "name": "MAP (manifold pressure) signal",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "in intake manifold",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A15"
+   },
+   {
+    "t": "wire",
+    "v": "WHT/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Intake manifold pressure sensor",
+    "loc": "in intake manifold",
+    "term": "T2"
+   }
+  ],
+  "ess": true,
+  "essreason": "MAP (manifold pressure) \u2014 load sensing"
+ },
+ {
+  "pin": "A48",
+  "color": "BLU",
+  "name": "MAP reference / return",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "in intake manifold",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A48"
+   },
+   {
+    "t": "wire",
+    "v": "BLU"
+   },
+   {
+    "t": "component",
+    "v": "Intake manifold pressure sensor",
+    "loc": "in intake manifold",
+    "term": "T3"
+   }
+  ],
+  "ess": true,
+  "essreason": "MAP (manifold pressure) \u2014 load sensing"
+ },
+ {
+  "pin": "A12",
+  "color": "YEL",
+  "name": "ECT coolant-temp signal",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "on engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A12"
+   },
+   {
+    "t": "wire",
+    "v": "YEL"
+   },
+   {
+    "t": "component",
+    "v": "Coolant temperature sensor",
+    "loc": "on engine",
+    "term": "T2"
+   }
+  ],
+  "ess": true,
+  "essreason": "coolant temp (ECT) \u2014 fueling / warmup / fan"
+ },
+ {
+  "pin": "A14",
+  "color": "BLU/BRN",
+  "name": "Fuel pressure/temp sensor",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "left front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A14"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Fuel pressure & temperature sensor",
+    "loc": "left front of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A46",
+  "color": "GRY/BLU",
+  "name": "Fuel pressure/temp sensor (2)",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "left front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A46"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BLU"
+   },
+   {
+    "t": "component",
+    "v": "Fuel pressure & temperature sensor",
+    "loc": "left front of engine",
+    "term": "T2"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A16",
+  "color": "GRY",
+  "name": "Oil pressure sensor",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "lower left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A16"
+   },
+   {
+    "t": "wire",
+    "v": "GRY"
+   },
+   {
+    "t": "component",
+    "v": "Oil pressure sensor",
+    "loc": "lower left side of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A17",
+  "color": "GRY/YEL",
+  "name": "Oil level sensor",
+  "sub": "Air & temp",
+  "conf": "HIGH",
+  "loc": "in oil cooler",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A17"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/YEL"
+   },
+   {
+    "t": "component",
+    "v": "Oil level sensor",
+    "loc": "in oil cooler",
+    "term": "T2"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A78",
+  "color": "GRN/BLU",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A78"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLU"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A79",
+  "color": "GRY/YEL",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A79"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/YEL"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A80",
+  "color": "VIO/GRY",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A80"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/GRY"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A81",
+  "color": "YEL/ORG",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A81"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A82",
+  "color": "BLU/RED",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A82"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/RED"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A83",
+  "color": "GRN/WHT",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A83"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/WHT"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A84",
+  "color": "GRY/BRN",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A84"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "A85",
+  "color": "VIO/ORG",
+  "name": "Injector (one cylinder)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A85"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Fuel injector",
+    "loc": "top of engine",
+    "term": "low side"
+   },
+   {
+    "t": "note",
+    "v": "high side = WHT +12V from fuel-injection relay"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector driver \u2014 fuel"
+ },
+ {
+  "pin": "inj-12V",
+  "color": "WHT",
+  "name": "Injector +12V feed (all 8)",
+  "sub": "Fuel: injectors \u00d78",
+  "conf": "HIGH",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Fuel-injection relay"
+   },
+   {
+    "t": "wire",
+    "v": "WHT"
+   },
+   {
+    "t": "component",
+    "v": "all 8 injectors",
+    "loc": "top of engine",
+    "term": "+12V"
+   }
+  ],
+  "ess": true,
+  "essreason": "injector +12V feed from relay"
+ },
+ {
+  "pin": "A54",
+  "color": "BLU/BRN",
+  "name": "Ignition coil \u2014 cylinder 7 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A54"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 7",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A55",
+  "color": "RED",
+  "name": "Ignition coil \u2014 cylinder 8 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A55"
+   },
+   {
+    "t": "wire",
+    "v": "RED"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 8",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A56",
+  "color": "VIO/BRN",
+  "name": "Ignition coil \u2014 cylinder 5 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A56"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 5",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A57",
+  "color": "GRY/BLK",
+  "name": "Ignition coil \u2014 cylinder 6 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A57"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 6",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A58",
+  "color": "GRN/VIO",
+  "name": "Ignition coil \u2014 cylinder 3 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A58"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 3",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A59",
+  "color": "BLU/ORG",
+  "name": "Ignition coil \u2014 cylinder 4 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A59"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 4",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A60",
+  "color": "YEL/BLU",
+  "name": "Ignition coil \u2014 cylinder 1 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A60"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/BLU"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 1",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "A61",
+  "color": "VIO/BLK",
+  "name": "Ignition coil \u2014 cylinder 2 (IGT)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A61"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Coil-on-plug CYL 2",
+    "loc": "top of engine",
+    "term": "T4 trigger (IGT)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition coil trigger \u2014 spark"
+ },
+ {
+  "pin": "coil-12V",
+  "color": "YEL/GRY",
+  "name": "Coil +12V feed (switched)",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "HIGH",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/GRY"
+   },
+   {
+    "t": "component",
+    "v": "all 8 coils",
+    "loc": "top of engine",
+    "term": "+12V"
+   }
+  ],
+  "ess": true,
+  "essreason": "coil +12V feed / ground"
+ },
+ {
+  "pin": "coil-GND",
+  "color": "BLK/x",
+  "name": "Coil power ground",
+  "sub": "Ignition: coils \u00d78",
+  "conf": "HIGH",
+  "loc": "top front of engine",
+  "hops": [
+   {
+    "t": "component",
+    "v": "coils",
+    "loc": "top of engine",
+    "term": "T3"
+   },
+   {
+    "t": "wire",
+    "v": "BLK/x"
+   },
+   {
+    "t": "ground",
+    "v": "G88",
+    "loc": "top front of engine, near spark plugs (coil ground)"
+   },
+   {
+    "t": "ground",
+    "v": "G89",
+    "loc": "left front of engine (coil ground)"
+   }
+  ],
+  "ess": true,
+  "essreason": "coil +12V feed / ground"
+ },
+ {
+  "pin": "A19",
+  "color": "GRY/BLK",
+  "name": "Front knock sensor (+)",
+  "sub": "Knock",
+  "conf": "HIGH",
+  "loc": "top front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A19"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Front knock sensor",
+    "loc": "top front of engine",
+    "term": "T2"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A42",
+  "color": "VIO/ORG",
+  "name": "Front knock sensor (-)",
+  "sub": "Knock",
+  "conf": "HIGH",
+  "loc": "top front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A42"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Front knock sensor",
+    "loc": "top front of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A20",
+  "color": "GRN/RED",
+  "name": "Rear knock sensor (+)",
+  "sub": "Knock",
+  "conf": "HIGH",
+  "loc": "top rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A20"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/RED"
+   },
+   {
+    "t": "component",
+    "v": "Rear knock sensor",
+    "loc": "top rear of engine",
+    "term": "T2"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A43",
+  "color": "YEL/RED",
+  "name": "Rear knock sensor (-)",
+  "sub": "Knock",
+  "conf": "HIGH",
+  "loc": "top rear of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A43"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/RED"
+   },
+   {
+    "t": "component",
+    "v": "Rear knock sensor",
+    "loc": "top rear of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A26",
+  "color": "GRN/BLK",
+  "name": "Front O2 bank 1 (pre-cat) signal",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "exhaust manifold B1",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A26"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Front O2 sensor bank 1 (control)",
+    "loc": "exhaust manifold",
+    "term": "T4"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A27",
+  "color": "VIO/BRN",
+  "name": "Front O2 bank 1 (pre-cat) signal",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "exhaust manifold B1",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A27"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Front O2 sensor bank 1 (control)",
+    "loc": "exhaust manifold",
+    "term": "T3"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A28",
+  "color": "YEL/GRN",
+  "name": "Front O2 bank 2 (pre-cat) signal",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "exhaust manifold B2",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A28"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Front O2 sensor bank 2 (control)",
+    "loc": "exhaust manifold",
+    "term": "T4"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A29",
+  "color": "YEL/GRN",
+  "name": "Front O2 bank 2 (pre-cat) signal",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "exhaust manifold B2",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A29"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Front O2 sensor bank 2 (control)",
+    "loc": "exhaust manifold",
+    "term": "T3"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A22",
+  "color": "GRN",
+  "name": "Rear O2 bank 2 (post-cat)",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "right catalytic converter",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A22"
+   },
+   {
+    "t": "wire",
+    "v": "GRN"
+   },
+   {
+    "t": "component",
+    "v": "Rear O2 sensor bank 2 (monitor)",
+    "loc": "at catalytic converter",
+    "term": "T3"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A40",
+  "color": "VIO/GRN",
+  "name": "Rear O2 bank 2 (post-cat)",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "right catalytic converter",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A40"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Rear O2 sensor bank 2 (monitor)",
+    "loc": "at catalytic converter",
+    "term": "T4"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A41",
+  "color": "BLU/BLK",
+  "name": "Rear O2 bank 1 (post-cat)",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "catalytic converter",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A41"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Rear O2 sensor bank 1 (monitor)",
+    "loc": "at catalytic converter",
+    "term": "T4"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A45",
+  "color": "WHT/GRN",
+  "name": "Rear O2 bank 1 (post-cat)",
+  "sub": "Fuel control: O2",
+  "conf": "HIGH",
+  "loc": "catalytic converter",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A45"
+   },
+   {
+    "t": "wire",
+    "v": "WHT/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Rear O2 sensor bank 1 (monitor)",
+    "loc": "at catalytic converter",
+    "term": "T3"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A75",
+  "color": "YEL/VIO",
+  "name": "Electronic throttle actuator (T1)",
+  "sub": "Throttle (ETCS-i)",
+  "conf": "HIGH",
+  "loc": "on throttle body",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A75"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Electronic throttle actuator",
+    "loc": "on throttle body",
+    "term": "T1"
+   }
+  ],
+  "ess": true,
+  "essreason": "electronic throttle \u2014 avoids P2106 limp, controls idle/air"
+ },
+ {
+  "pin": "A74",
+  "color": "BLU/GRN",
+  "name": "Electronic throttle actuator (T2)",
+  "sub": "Throttle (ETCS-i)",
+  "conf": "HIGH",
+  "loc": "on throttle body",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A74"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Electronic throttle actuator",
+    "loc": "on throttle body",
+    "term": "T2"
+   }
+  ],
+  "ess": true,
+  "essreason": "electronic throttle \u2014 avoids P2106 limp, controls idle/air"
+ },
+ {
+  "pin": "A67",
+  "color": "GRN/VIO",
+  "name": "Electronic throttle actuator (T4)",
+  "sub": "Throttle (ETCS-i)",
+  "conf": "HIGH",
+  "loc": "on throttle body",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A67"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/VIO"
+   },
+   {
+    "t": "component",
+    "v": "Electronic throttle actuator",
+    "loc": "on throttle body",
+    "term": "T4"
+   }
+  ],
+  "ess": true,
+  "essreason": "electronic throttle \u2014 avoids P2106 limp, controls idle/air"
+ },
+ {
+  "pin": "A65",
+  "color": "BLU/RED",
+  "name": "Electronic throttle actuator (T6)",
+  "sub": "Throttle (ETCS-i)",
+  "conf": "HIGH",
+  "loc": "on throttle body",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A65"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/RED"
+   },
+   {
+    "t": "component",
+    "v": "Electronic throttle actuator",
+    "loc": "on throttle body",
+    "term": "T6"
+   }
+  ],
+  "ess": true,
+  "essreason": "electronic throttle \u2014 avoids P2106 limp, controls idle/air"
+ },
+ {
+  "pin": "A95",
+  "color": "WHT/GRN",
+  "name": "Variable intake valve / flap",
+  "sub": "Throttle (ETCS-i)",
+  "conf": "HIGH",
+  "loc": "intake",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A95"
+   },
+   {
+    "t": "wire",
+    "v": "WHT/GRN"
+   },
+   {
+    "t": "component",
+    "v": "Variable intake valve",
+    "loc": "intake",
+    "term": "T2"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A86",
+  "color": "VIO",
+  "name": "VVT oil-control solenoid (intake VVT, bank 2)",
+  "sub": "VVT solenoids",
+  "conf": "STRONG",
+  "loc": "top front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A86"
+   },
+   {
+    "t": "wire",
+    "v": "VIO"
+   },
+   {
+    "t": "component",
+    "v": "VVT solenoid (intake VVT, bank 2)",
+    "loc": "top front of engine",
+    "term": "T2 driver"
+   }
+  ],
+  "ess": true,
+  "essreason": "VVT solenoids \u2014 cam phasing (the 4-cam advantage)"
+ },
+ {
+  "pin": "A87",
+  "color": "YEL/BLK",
+  "name": "VVT oil-control solenoid (intake VVT, bank 1)",
+  "sub": "VVT solenoids",
+  "conf": "STRONG",
+  "loc": "top left front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A87"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/BLK"
+   },
+   {
+    "t": "component",
+    "v": "VVT solenoid (intake VVT, bank 1)",
+    "loc": "top left front of engine",
+    "term": "T2 driver"
+   }
+  ],
+  "ess": true,
+  "essreason": "VVT solenoids \u2014 cam phasing (the 4-cam advantage)"
+ },
+ {
+  "pin": "A90",
+  "color": "YEL/GRY",
+  "name": "VVT oil-control solenoid (exhaust VVT, bank 2)",
+  "sub": "VVT solenoids",
+  "conf": "STRONG",
+  "loc": "top right front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A90"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/GRY"
+   },
+   {
+    "t": "component",
+    "v": "VVT solenoid (exhaust VVT, bank 2)",
+    "loc": "top right front of engine",
+    "term": "T2 driver"
+   }
+  ],
+  "ess": true,
+  "essreason": "VVT solenoids \u2014 cam phasing (the 4-cam advantage)"
+ },
+ {
+  "pin": "A91",
+  "color": "BRN/VIO",
+  "name": "VVT oil-control solenoid (exhaust VVT, bank 1)",
+  "sub": "VVT solenoids",
+  "conf": "STRONG",
+  "loc": "top left front of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A91"
+   },
+   {
+    "t": "wire",
+    "v": "BRN/VIO"
+   },
+   {
+    "t": "component",
+    "v": "VVT solenoid (exhaust VVT, bank 1)",
+    "loc": "top left front of engine",
+    "term": "T2 driver"
+   }
+  ],
+  "ess": true,
+  "essreason": "VVT solenoids \u2014 cam phasing (the 4-cam advantage)"
+ },
+ {
+  "pin": "vvt-12V",
+  "color": "GRY/BLU",
+  "name": "VVT solenoid +12V feed (all 4)",
+  "sub": "VVT solenoids",
+  "conf": "STRONG",
+  "loc": "top of engine",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay / B:4"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BLU"
+   },
+   {
+    "t": "component",
+    "v": "all 4 VVT solenoids",
+    "loc": "top of engine",
+    "term": "T1"
+   }
+  ],
+  "ess": true,
+  "essreason": "VVT solenoids \u2014 cam phasing (the 4-cam advantage)"
+ },
+ {
+  "pin": "B:54",
+  "color": "RD-VT",
+  "name": "+12V constant (keep-alive / RAM)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "battery",
+  "hops": [
+   {
+    "t": "source",
+    "v": "Battery +"
+   },
+   {
+    "t": "fuse",
+    "v": "engine fusebox",
+    "amp": null
+   },
+   {
+    "t": "wire",
+    "v": "RD-VT"
+   },
+   {
+    "t": "pin",
+    "v": "B:54"
+   }
+  ],
+  "ess": true,
+  "essreason": "constant +12V (keep-alive / RAM)"
+ },
+ {
+  "pin": "B:30",
+  "color": "VT-BN",
+  "name": "+12V ignition / wake",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "ignition switch",
+  "hops": [
+   {
+    "t": "source",
+    "v": "Ignition switch"
+   },
+   {
+    "t": "wire",
+    "v": "VT-BN"
+   },
+   {
+    "t": "pin",
+    "v": "B:30"
+   }
+  ],
+  "ess": true,
+  "essreason": "ignition / wake \u2014 ECU won't power up without it"
+ },
+ {
+  "pin": "B:16",
+  "color": "GY-VT",
+  "name": "Main-relay coil drive (ECU output)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "fusebox",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B:16"
+   },
+   {
+    "t": "wire",
+    "v": "GY-VT"
+   },
+   {
+    "t": "relay",
+    "v": "Engine Management Main Relay (coil)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ECU drives the main relay coil \u2014 no relay, no power to injectors/coils"
+ },
+ {
+  "pin": "B:6",
+  "color": "BU-BN",
+  "name": "+12V switched (from main relay)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "main relay",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay (out)"
+   },
+   {
+    "t": "wire",
+    "v": "BU-BN"
+   },
+   {
+    "t": "pin",
+    "v": "B:6"
+   }
+  ],
+  "ess": true,
+  "essreason": "switched +12V from main relay"
+ },
+ {
+  "pin": "B:4",
+  "color": "GY-BU",
+  "name": "+12V switched (also VVT feed)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "main relay",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay (out)"
+   },
+   {
+    "t": "wire",
+    "v": "GY-BU"
+   },
+   {
+    "t": "pin",
+    "v": "B:4"
+   }
+  ],
+  "ess": true,
+  "essreason": "switched +12V from main relay"
+ },
+ {
+  "pin": "B:1",
+  "color": "BK-YE",
+  "name": "ECU power ground",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B:1"
+   },
+   {
+    "t": "wire",
+    "v": "BK-YE"
+   },
+   {
+    "t": "ground",
+    "v": "G90",
+    "loc": "left side of engine (ECM/main ground connection)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ECU ground"
+ },
+ {
+  "pin": "B:2",
+  "color": "BK-YE",
+  "name": "ECU power ground",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B:2"
+   },
+   {
+    "t": "wire",
+    "v": "BK-YE"
+   },
+   {
+    "t": "ground",
+    "v": "G90",
+    "loc": "left side of engine (ECM/main ground connection)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ECU ground"
+ },
+ {
+  "pin": "B:3",
+  "color": "BK-YE",
+  "name": "ECU power ground",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B:3"
+   },
+   {
+    "t": "wire",
+    "v": "BK-YE"
+   },
+   {
+    "t": "ground",
+    "v": "G90",
+    "loc": "left side of engine (ECM/main ground connection)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ECU ground"
+ },
+ {
+  "pin": "B:5",
+  "color": "BK-YE",
+  "name": "ECU power ground",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "left side of engine",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B:5"
+   },
+   {
+    "t": "wire",
+    "v": "BK-YE"
+   },
+   {
+    "t": "ground",
+    "v": "G90",
+    "loc": "left side of engine (ECM/main ground connection)"
+   }
+  ],
+  "ess": true,
+  "essreason": "ECU ground"
+ },
+ {
+  "pin": "B:58",
+  "color": "BU-BK",
+  "name": "CAN-H (bus node B58, High-Speed CAN)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "high-speed CAN bus",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "ECM CAN-H"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "bus node B58"
+   },
+   {
+    "t": "component",
+    "v": "High-Speed CAN BUS 1",
+    "loc": "powertrain",
+    "term": "\u2192 TCM, CEM, cluster, DLC"
+   }
+  ],
+  "ess": true,
+  "essreason": "CAN-H / CAN-L (for dashboard/diag + transmission; not strictly needed to run)"
+ },
+ {
+  "pin": "B:45",
+  "color": "GN-BK",
+  "name": "CAN-L (bus node B45, High-Speed CAN)",
+  "sub": "Power & CAN",
+  "conf": "VERIFIED",
+  "loc": "high-speed CAN bus",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "ECM CAN-L"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "bus node B45"
+   },
+   {
+    "t": "component",
+    "v": "High-Speed CAN BUS 1",
+    "loc": "powertrain",
+    "term": "\u2192 TCM, CEM, cluster, DLC"
+   }
+  ],
+  "ess": true,
+  "essreason": "CAN-H / CAN-L (for dashboard/diag + transmission; not strictly needed to run)"
+ },
+ {
+  "pin": "A25",
+  "color": "BLU/BRN",
+  "name": "Alternator LIN comms (4.4L; A92 on 3.2L)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "in alternator",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A25"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Alternator control module (LIN)",
+    "loc": "in alternator",
+    "term": "C2 pin 1"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "CAN node B54",
+  "color": "BLU/BLK",
+  "name": "CAN-H splice (next node from ECM)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "harness splice",
+  "hops": [
+   {
+    "t": "splice",
+    "v": "bus node B54"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "\u2192 B58 \u2192 ECM / rest of bus"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "CAN node B41",
+  "color": "GRN/BLK",
+  "name": "CAN-L splice (next node from ECM)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "harness splice",
+  "hops": [
+   {
+    "t": "splice",
+    "v": "bus node B41"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "\u2192 B45 \u2192 ECM / rest of bus"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM pin14",
+  "color": "BLU/BLK",
+  "name": "TCM CAN-H (connector pin 14)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "on transmission",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "on transmission",
+    "term": "pin 14"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "High-Speed CAN bus \u2192 ECM"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM pin6",
+  "color": "GRN/BLK",
+  "name": "TCM CAN-L (connector pin 6)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "on transmission",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "on transmission",
+    "term": "pin 6"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "High-Speed CAN bus \u2192 ECM"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM pin7",
+  "color": "BRN/VIO",
+  "name": "TCM LIN (connector pin 7)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "on transmission",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "on transmission",
+    "term": "pin 7"
+   },
+   {
+    "t": "wire",
+    "v": "BRN/VIO"
+   },
+   {
+    "t": "component",
+    "v": "LIN sub-bus",
+    "loc": "",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "CAN members",
+  "color": "\u2014",
+  "name": "Modules on High-Speed CAN BUS 1 (what the ECM talks to)",
+  "sub": "Data bus (CAN / LIN)",
+  "conf": "HIGH",
+  "loc": "vehicle-wide",
+  "hops": [
+   {
+    "t": "component",
+    "v": "ECM + TCM + CEM + instrument cluster + DLC(OBD)",
+    "loc": "",
+    "term": "core powertrain"
+   },
+   {
+    "t": "note",
+    "v": "also: Suspension(SUM) p15/16, Parking-brake p16/17, Differential p7/8, Headlamp p5/6, Body Control(BCM), Body-sensor cluster, Gear-selector. Bus nodes: B54/B58 (CAN-H), B41/B45 (CAN-L). 'B18' is not a bus node."
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "fuse-A43",
+  "color": "RED",
+  "name": "60A feed \u2192 Engine Management Main Relay (fusebox slot A43)",
+  "sub": "Fusebox (S80 engine box)",
+  "conf": "HIGH",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "source",
+    "v": "Battery +"
+   },
+   {
+    "t": "fuse",
+    "v": "A43",
+    "amp": 60
+   },
+   {
+    "t": "wire",
+    "v": "RED"
+   },
+   {
+    "t": "relay",
+    "v": "Engine Management Main Relay"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "fuse-B30",
+  "color": "RED/x",
+  "name": "10A \u2014 engine control / sensors",
+  "sub": "Fusebox (S80 engine box)",
+  "conf": "HIGH",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay"
+   },
+   {
+    "t": "fuse",
+    "v": "B30",
+    "amp": 10
+   },
+   {
+    "t": "component",
+    "v": "engine control / sensors",
+    "loc": "",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "fuse-B31",
+  "color": "RED/x",
+  "name": "15A \u2014 engine system",
+  "sub": "Fusebox (S80 engine box)",
+  "conf": "HIGH",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay"
+   },
+   {
+    "t": "fuse",
+    "v": "B31",
+    "amp": 15
+   },
+   {
+    "t": "component",
+    "v": "engine system",
+    "loc": "",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "fuse-B32",
+  "color": "RED/x",
+  "name": "15A \u2014 engine system",
+  "sub": "Fusebox (S80 engine box)",
+  "conf": "HIGH",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "relay",
+    "v": "Main relay"
+   },
+   {
+    "t": "fuse",
+    "v": "B32",
+    "amp": 15
+   },
+   {
+    "t": "component",
+    "v": "engine system",
+    "loc": "",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM CAN-H",
+  "color": "BLU/BLK",
+  "name": "TCM \u2194 ECU link: CAN-H (same bus as ECU B:58)",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "CONFIRM",
+  "loc": "left rear of engine compartment",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "in TF-80SC valve body",
+    "term": "CAN-H"
+   },
+   {
+    "t": "wire",
+    "v": "BLU/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "Powertrain CAN bus"
+   },
+   {
+    "t": "pin",
+    "v": "ECU B:58"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM CAN-L",
+  "color": "GRN/BLK",
+  "name": "TCM \u2194 ECU link: CAN-L (same bus as ECU B:45)",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "CONFIRM",
+  "loc": "left rear of engine compartment",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "in TF-80SC valve body",
+    "term": "CAN-L"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "splice",
+    "v": "Powertrain CAN bus"
+   },
+   {
+    "t": "pin",
+    "v": "ECU B:45"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM +12V",
+  "color": "RED",
+  "name": "TCM battery feed",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "CONFIRM",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "source",
+    "v": "Battery + (via fusebox)"
+   },
+   {
+    "t": "wire",
+    "v": "RED"
+   },
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "valve body",
+    "term": "+12V"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "TCM ign",
+  "color": "VIO/BRN",
+  "name": "TCM ignition feed",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "CONFIRM",
+  "loc": "engine fusebox",
+  "hops": [
+   {
+    "t": "source",
+    "v": "Ignition supply"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "valve body",
+    "term": "ign"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "Output speed",
+  "color": "GRN/BLK",
+  "name": "Output speed sensor \u2192 TCM",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "CONFIRM",
+  "loc": "base of transmission",
+  "hops": [
+   {
+    "t": "component",
+    "v": "Output speed sensor",
+    "loc": "on transmission",
+    "term": "signal"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BLK"
+   },
+   {
+    "t": "component",
+    "v": "Transmission Control Module",
+    "loc": "valve body",
+    "term": "T6/7"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "Trans solenoids",
+  "color": "internal",
+  "name": "Shift/pressure solenoids (SLB1,SLC2,SLC3,SL,line) \u2014 TCM-driven, internal",
+  "sub": "Transmission (TCM / CAN)",
+  "conf": "VERIFIED",
+  "loc": "inside TF-80SC",
+  "hops": [
+   {
+    "t": "component",
+    "v": "TCM",
+    "loc": "valve body",
+    "term": "solenoid drivers"
+   },
+   {
+    "t": "note",
+    "v": "6 internal solenoids in the Aisin TF-80SC mechatronic \u2014 NOT wired to the ECU. ECU only shares rpm/torque over CAN."
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B7",
+  "color": "BLU/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B7"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B8",
+  "color": "BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B8"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B9",
+  "color": "BLK/WHT",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "AIR CONDITIONING",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B9"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLK/WHT (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B10",
+  "color": "BLK/WHT",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "AIR CONDITIONING",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B10"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLK/WHT (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B11",
+  "color": "GRN/BRN",
+  "name": "Sensor 5V / supply",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B11"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Sensor 5V / supply",
+    "loc": "SENSOR",
+    "term": ""
+   }
+  ],
+  "ess": true,
+  "essreason": "sensor 5V supply"
+ },
+ {
+  "pin": "B12",
+  "color": "GRN/BRN",
+  "name": "Sensor 5V / supply",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B12"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Sensor 5V / supply",
+    "loc": "SENSOR",
+    "term": ""
+   }
+  ],
+  "ess": true,
+  "essreason": "sensor 5V supply"
+ },
+ {
+  "pin": "B13",
+  "color": "GRN/BRN",
+  "name": "Sensor 5V / supply",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B13"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/BRN"
+   },
+   {
+    "t": "component",
+    "v": "Sensor 5V / supply",
+    "loc": "SENSOR",
+    "term": ""
+   }
+  ],
+  "ess": true,
+  "essreason": "sensor 5V supply"
+ },
+ {
+  "pin": "B14",
+  "color": "GRY/BRN",
+  "name": "TCM communication",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B14"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BRN"
+   },
+   {
+    "t": "component",
+    "v": "TCM communication",
+    "loc": "MODULE (TCM)",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B15",
+  "color": "GRY/BRN",
+  "name": "TCM communication",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B15"
+   },
+   {
+    "t": "wire",
+    "v": "GRY/BRN"
+   },
+   {
+    "t": "component",
+    "v": "TCM communication",
+    "loc": "MODULE (TCM)",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B17",
+  "color": "GRY/VIO",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B17"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~GRY/VIO (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B18",
+  "color": "GRY/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B18"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~GRY/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B19",
+  "color": "GRY/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B19"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~GRY/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B20",
+  "color": "YEL/ORG",
+  "name": "Fuel pump control",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B20"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Fuel pump control",
+    "loc": "FUEL PUMP",
+    "term": ""
+   }
+  ],
+  "ess": true,
+  "essreason": "fuel pump control \u2014 no fuel pressure without it"
+ },
+ {
+  "pin": "B21",
+  "color": "YEL/ORG",
+  "name": "Fuel pump control",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B21"
+   },
+   {
+    "t": "wire",
+    "v": "YEL/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Fuel pump control",
+    "loc": "FUEL PUMP",
+    "term": ""
+   }
+  ],
+  "ess": true,
+  "essreason": "fuel pump control \u2014 no fuel pressure without it"
+ },
+ {
+  "pin": "B22",
+  "color": "GRN/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B22"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B23",
+  "color": "GRN/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B23"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B24",
+  "color": "GRN/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B24"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B25",
+  "color": "GRN/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B25"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B26",
+  "color": "VIO/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B26"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B27",
+  "color": "VIO/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B27"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B28",
+  "color": "BLU/WHT",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B28"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/WHT (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B29",
+  "color": "WHT",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "AIR CONDITIONING",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B29"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~WHT (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B31",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B31"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B32",
+  "color": "VIO/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B32"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B33",
+  "color": "VIO/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B33"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B34",
+  "color": "VIO/ORG",
+  "name": "Evap / fuel-leakage pump",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B34"
+   },
+   {
+    "t": "wire",
+    "v": "VIO/ORG"
+   },
+   {
+    "t": "component",
+    "v": "Evap / fuel-leakage pump",
+    "loc": "FUEL LEAKAGE",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B35",
+  "color": "VIO/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "FUEL LEAKAGE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B35"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B36",
+  "color": "VIO/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "FUEL LEAKAGE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B36"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B37",
+  "color": "unknown",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B37"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~? (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B38",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B38"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B39",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B39"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B40",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B40"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B41",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B41"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B42",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B42"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B43",
+  "color": "VIO/BRN",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B43"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~VIO/BRN (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B44",
+  "color": "GRN/BLK",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "STARTING/",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B44"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~GRN/BLK (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B46",
+  "color": "WHT/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B46"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~WHT/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B47",
+  "color": "WHT/ORG",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B47"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~WHT/ORG (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B48",
+  "color": "BLU/GRY",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "FUEL LEAKAGE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B48"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/GRY (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B49",
+  "color": "BLU/GRY",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "FUEL LEAKAGE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B49"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/GRY (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B50",
+  "color": "GRN/RED",
+  "name": "Charging / alternator control",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B50"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/RED"
+   },
+   {
+    "t": "component",
+    "v": "Charging / alternator control",
+    "loc": "CHARGING",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B51",
+  "color": "GRN/RED",
+  "name": "Charging / alternator control",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B51"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/RED"
+   },
+   {
+    "t": "component",
+    "v": "Charging / alternator control",
+    "loc": "CHARGING",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B52",
+  "color": "GRN/RED",
+  "name": "Charging / alternator control",
+  "sub": "Connector B \u2014 vehicle I/O",
+  "conf": "CONFIRM",
+  "loc": "ECM connector B",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B52"
+   },
+   {
+    "t": "wire",
+    "v": "GRN/RED"
+   },
+   {
+    "t": "component",
+    "v": "Charging / alternator control",
+    "loc": "CHARGING",
+    "term": ""
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B53",
+  "color": "RED/VIO",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B53"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~RED/VIO (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B55",
+  "color": "RED/VIO",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B55"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~RED/VIO (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B56",
+  "color": "BLU/BLK",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B56"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/BLK (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "B57",
+  "color": "BLU/BLK",
+  "name": "\u2014 connector-B pin, function not confirmed \u2014",
+  "sub": "Connector B \u2014 other pins (sheet-read)",
+  "conf": "UNTRACED",
+  "loc": "COMPUTER DATA",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "B57"
+   },
+   {
+    "t": "note",
+    "v": "on ECM connector B; wire ~BLU/BLK (read from sheet 272xxx, verify); carries vehicle I/O (AC/evap/sensor/etc.)"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A1",
+  "color": "unknown",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A1"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~unknown (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A2",
+  "color": "unknown",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A2"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~unknown (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A3",
+  "color": "GRN/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A3"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A4",
+  "color": "GRN/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A4"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A5",
+  "color": "GRN/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A5"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A7",
+  "color": "VIO",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A7"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A8",
+  "color": "VIO",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A8"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A9",
+  "color": "BLU",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A9"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A10",
+  "color": "BLU",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A10"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A11",
+  "color": "BLU/ORG",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A11"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/ORG (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A13",
+  "color": "BLU/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A13"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A18",
+  "color": "VIO/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A18"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A21",
+  "color": "GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "REAR KNOCK",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A21"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A23",
+  "color": "YEL",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR (BANK 2)",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A23"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A24",
+  "color": "YEL",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A24"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A35",
+  "color": "YEL/RED",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A35"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL/RED (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A36",
+  "color": "YEL/RED",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A36"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL/RED (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A37",
+  "color": "YEL/RED",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A37"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL/RED (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A38",
+  "color": "VIO/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR (BANK 2)",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A38"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A39",
+  "color": "VIO/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "SENSOR (BANK 2)",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A39"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A44",
+  "color": "WHT/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "REAR KNOCK",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A44"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~WHT/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A47",
+  "color": "GRY",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A47"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRY (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A49",
+  "color": "BLU",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "INTAKE MANIFOLD",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A49"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A50",
+  "color": "BLU",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "INTAKE MANIFOLD",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A50"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A51",
+  "color": "BLU/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "A51  BLU/BRN",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A51"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A52",
+  "color": "BLU/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A52"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A53",
+  "color": "BLU/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A53"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A62",
+  "color": "YEL/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A62"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A63",
+  "color": "BLU/ORG",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A63"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/ORG (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A64",
+  "color": "VIO/WHT",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A64"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~VIO/WHT (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A68",
+  "color": "YEL",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A68"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A69",
+  "color": "BLU/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A69"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A71",
+  "color": "BLU/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A71"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A72",
+  "color": "GRN/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A72"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A73",
+  "color": "BLU/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A73"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A76",
+  "color": "YEL/BLK",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A76"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~YEL/BLK (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A77",
+  "color": "BLU/WHT",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A77"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~BLU/WHT (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A88",
+  "color": "GRN/BRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A88"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRN/BRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A89",
+  "color": "GRY/VIO",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A89"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRY/VIO (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A92",
+  "color": "GRY/BLK",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A92"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRY/BLK (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A93",
+  "color": "GRY/BLK",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "not identified",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A93"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~GRY/BLK (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A94",
+  "color": "WHT/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "VARIABLE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A94"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~WHT/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A96",
+  "color": "WHT/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "VARIABLE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A96"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~WHT/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ },
+ {
+  "pin": "A97",
+  "color": "WHT/GRN",
+  "name": "\u2014 not individually traced (verify on diagram) \u2014",
+  "sub": "Unassigned A-pins (verify)",
+  "conf": "UNTRACED",
+  "loc": "VARIABLE",
+  "hops": [
+   {
+    "t": "pin",
+    "v": "A97"
+   },
+   {
+    "t": "note",
+    "v": "wire colour ~WHT/GRN (approx \u2014 adjacent-label read, confirm against the sheet); destination not confirmed"
+   }
+  ],
+  "ess": false
+ }
+]

@@ -1,0 +1,5 @@
+# Runtime: none — Python 3.9+ standard library + tkinter only.
+# tkinter ships with python.org installers and most distros (Debian/Ubuntu: apt install python3-tk).
+# CAN diagnostics use native SocketCAN (Linux) — no python-can needed.
+#
+# Build-only (for making installers): pyinstaller
